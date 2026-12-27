@@ -1,2 +1,7 @@
-# Real-Time-Distance-Monitoring-and-Motor-Speed-Control-via-MATLAB-and-Arduino-Interfacing
-This project presents a real-time sliding door automation system using MATLAB and Arduino. An ultrasonic sensor detects human presence within 50 cm, and based on the distance, MATLAB sends control signals to Arduino to operate a DC motor via an L298N driver. 
+# Distance-controlled sliding door
+
+An ultrasonic sensor detects a person within 50 cm. MATLAB sends control signals to an Arduino, which drives a DC motor through an L298N motor driver.
+
+[Open the project report](github%20mathlab%20work.docx) · DOCX
+
+The repository contains the design report. Separate MATLAB and Arduino source files are not included.
